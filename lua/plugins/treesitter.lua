@@ -1,9 +1,9 @@
--- Customize Treesitter
-
----@type LazySpec
 return {
-  "nvim-treesitter/nvim-treesitter",
-  opts = {
+-- Customize Treesitter
+"AstroNvim/astrocore",
+---@type AstroCoreOpts
+opts = {
+  treesitter = {
     ensure_installed = {
       "lua",
       "vim",
@@ -13,4 +13,5 @@ return {
       "cmake",
     },
   },
+},
 }
